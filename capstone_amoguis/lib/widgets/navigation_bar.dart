@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 
 class AppNavigationBar extends StatelessWidget {
@@ -25,6 +26,11 @@ class AppNavigationBar extends StatelessWidget {
           icon: Icon(Icons.calendar_month_outlined),
           selectedIcon: Icon(Icons.calendar_month),
           label: 'Timetable',
+        ),
+        NavigationDestination(
+          icon: Icon(Icons.edit_calendar_outlined),
+          selectedIcon: Icon(Icons.edit_calendar),
+          label: 'Manage',
         ),
       ],
     );

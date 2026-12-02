@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import '../models/class_schedule.dart';
 
@@ -20,9 +21,10 @@ class ClassCard extends StatelessWidget {
           children: [
             Text(
               schedule.subject,
-              style: Theme.of(
-                context,
-              ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+              style: Theme.of(context)
+                  .textTheme
+                  .titleMedium
+                  ?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 12),
 
@@ -44,7 +46,7 @@ class ClassCard extends StatelessWidget {
                   color: colorScheme.primary,
                 ),
                 const SizedBox(width: 8),
-                Text(schedule.room),
+                Text(schedule.locationLabel),
               ],
             ),
 

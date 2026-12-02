@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDvYBpkVbRG0foFVLMot0F_dNRzX68v2Rg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>348550562031</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.capstoneAmoguis</string>
+	<key>PROJECT_ID</key>
+	<string>class-schedule-viewer</string>
+	<key>STORAGE_BUCKET</key>
+	<string>class-schedule-viewer.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:348550562031:ios:9afc30ba19517b6fe9db1a</string>
+</dict>
+</plist>
