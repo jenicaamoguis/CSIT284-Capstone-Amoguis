@@ -17,10 +17,7 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
@@ -57,6 +54,15 @@ class DefaultFirebaseOptions {
     appId: '1:348550562031:android:1b3613cc03e84a4ce9db1a',
     messagingSenderId: '348550562031',
     projectId: 'class-schedule-viewer',
+    storageBucket: 'class-schedule-viewer.firebasestorage.app',
+  );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyDHMzqhP4MlIj3d4Ui8ToLWAcCTe-liHLs',
+    appId: '1:348550562031:web:bab8f083f515fe44e9db1a',
+    messagingSenderId: '348550562031',
+    projectId: 'class-schedule-viewer',
+    authDomain: 'class-schedule-viewer.firebaseapp.com',
     storageBucket: 'class-schedule-viewer.firebasestorage.app',
   );
 }
